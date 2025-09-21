@@ -1,0 +1,15 @@
+node_modules
+dist
+/src/config
+/src/logs
+logs
+/src/locales
+.env.*
+!.env.example
+!.env.local
+/.env.local
+/test
+src/locales/ar.json
+src/locales/en.json
+docs
+
